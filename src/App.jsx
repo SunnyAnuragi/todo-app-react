@@ -3,7 +3,7 @@ import { TodoProvider } from "./contexts";
 import "./App.css";
 import TodoForm from "./components/TodoForm";
 import TodoItem from "./components/TodoItem";
-
+// in this todo i learn about context api in depp and localStorage of sytem and subjects as context
 function App() {
   const [todos, setTodos] = useState([]);
 
